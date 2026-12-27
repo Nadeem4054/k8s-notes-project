@@ -2,8 +2,6 @@
 
 A simple notes app built with React and Django, deployed on a kubeadm cluster (1 master, 2 workers) on AWS EC2.
 
-Based on [django-notes-app](https://github.com/LondheShubham153/django-notes-app) by LondheShubham153.
-
 ## Requirements
 - Python 3.9
 - Node.js and React
