@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: notes-app
-          image: nadeem599/notes-app:v2 
+          image: nadeem599/notes-app:v3 
           ports:
             - containerPort: 8000
 
